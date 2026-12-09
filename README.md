@@ -47,7 +47,7 @@ The coefficients are per unit and uncentred. At the reference midpoints (FEV1 87
 | Table 2 points from "1 point per 0.40", rounded | all 12 reproduced |
 | Table 4 score-to-risk, scores 0 and 14 at the category midpoints | 0.7% and 64.5% (95% CI 61.2–67.7) |
 | 15 cases computed independently (Python), including every band boundary | linear predictor and probability to 1e-12; score and Table 4 risk identical |
-| Independent calculator for the 2012 equation | none found. Public ADO calculators use the 2009 index. |
+| Independent calculator for the 2012 update | none found |
 
 ## Service
 
