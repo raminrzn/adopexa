@@ -1,0 +1,167 @@
+[
+ {
+  "input": {
+   "age": 44.5,
+   "mmrc": 0,
+   "fev1_pct": 87
+  },
+  "linear_predictor": -5.01725,
+  "risk": 0.0065791423747135844,
+  "score": 0,
+  "table4": 0.7
+ },
+ {
+  "input": {
+   "age": 84.5,
+   "mmrc": 4,
+   "fev1_pct": 25
+  },
+  "linear_predictor": 0.6143500000000008,
+  "risk": 0.648932456153403,
+  "score": 14,
+  "table4": 64.5
+ },
+ {
+  "input": {
+   "age": 61,
+   "mmrc": 1,
+   "fev1_pct": 66
+  },
+  "linear_predictor": -2.9939999999999998,
+  "risk": 0.047697670370825646,
+  "score": 6,
+  "table4": 7.2
+ },
+ {
+  "input": {
+   "age": 40,
+   "mmrc": 0,
+   "fev1_pct": 81
+  },
+  "linear_predictor": -5.160799999999999,
+  "risk": 0.00570438150904071,
+  "score": 0,
+  "table4": 0.7
+ },
+ {
+  "input": {
+   "age": 49.99,
+   "mmrc": 0,
+   "fev1_pct": 80.99
+  },
+  "linear_predictor": -4.458215,
+  "risk": 0.011450390429544408,
+  "score": 1,
+  "table4": 1.0
+ },
+ {
+  "input": {
+   "age": 50,
+   "mmrc": 1,
+   "fev1_pct": 65
+  },
+  "linear_predictor": -3.7384999999999997,
+  "risk": 0.023236959313765203,
+  "score": 4,
+  "table4": 3.4
+ },
+ {
+  "input": {
+   "age": 59.9,
+   "mmrc": 2,
+   "fev1_pct": 64.9
+  },
+  "linear_predictor": -2.7811499999999993,
+  "risk": 0.05835133501468861,
+  "score": 5,
+  "table4": 4.9
+ },
+ {
+  "input": {
+   "age": 60,
+   "mmrc": 3,
+   "fev1_pct": 50
+  },
+  "linear_predictor": -2.0865,
+  "risk": 0.11041589066115114,
+  "score": 8,
+  "table4": 14.5
+ },
+ {
+  "input": {
+   "age": 69,
+   "mmrc": 3,
+   "fev1_pct": 50.5
+  },
+  "linear_predictor": -1.4681999999999995,
+  "risk": 0.18721635928201308,
+  "score": 8,
+  "table4": 14.5
+ },
+ {
+  "input": {
+   "age": 70,
+   "mmrc": 4,
+   "fev1_pct": 49.9
+  },
+  "linear_predictor": -1.1221199999999998,
+  "risk": 0.24561825709407517,
+  "score": 11,
+  "table4": 35.7
+ },
+ {
+  "input": {
+   "age": 79.5,
+   "mmrc": 2,
+   "fev1_pct": 36
+  },
+  "linear_predictor": -0.5709499999999998,
+  "risk": 0.36101764621870747,
+  "score": 9,
+  "table4": 20.1
+ },
+ {
+  "input": {
+   "age": 80,
+   "mmrc": 1,
+   "fev1_pct": 35.9
+  },
+  "linear_predictor": -0.7914199999999996,
+  "risk": 0.3118638492345909,
+  "score": 12,
+  "table4": 45.1
+ },
+ {
+  "input": {
+   "age": 95,
+   "mmrc": 4,
+   "fev1_pct": 18
+  },
+  "linear_predictor": 1.554100000000001,
+  "risk": 0.8255051105786774,
+  "score": 14,
+  "table4": 64.5
+ },
+ {
+  "input": {
+   "age": 55,
+   "mmrc": 0,
+   "fev1_pct": 100
+  },
+  "linear_predictor": -4.653499999999999,
+  "risk": 0.009438265190828389,
+  "score": 2,
+  "table4": 1.6
+ },
+ {
+  "input": {
+   "age": 72,
+   "mmrc": 2,
+   "fev1_pct": 42
+  },
+  "linear_predictor": -1.270999999999999,
+  "risk": 0.21908611663767497,
+  "score": 9,
+  "table4": 20.1
+ }
+]
